@@ -98,10 +98,10 @@ A free Windows app that replays every Formula 1 session since 2023 and works out
 <!-- RECENT:START -->
 | Repository | Latest commit | Language | Date |
 |:--|:--|:--|:--|
+| [**smartspend**](https://github.com/Adityavalaki/smartspend) | Merge pull request #20 from Adityavalaki/claude/fervent-turing-8jrojq | JavaScript | 2&nbsp;Jan&nbsp;2027 |
 | [**portfolio**](https://github.com/Adityavalaki/portfolio) | Merge pull request #20 from Adityavalaki/feature/hyperspeed-cover | JavaScript | 31&nbsp;Dec&nbsp;2026 |
 | [**racecraft**](https://github.com/Adityavalaki/racecraft) | README: link the new website | Python | 31&nbsp;Dec&nbsp;2026 |
 | [**Adityavalaki.github.io**](https://github.com/Adityavalaki/Adityavalaki.github.io) | Delete CNAME |  | 30&nbsp;Dec&nbsp;2026 |
-| [**F1-Race-Strategy-Analysis**](https://github.com/Adityavalaki/F1-Race-Strategy-Analysis) | Replace stale figure-status table in results.md with the v4 charts th… | Python | 14&nbsp;Dec&nbsp;2026 |
 <!-- RECENT:END -->
 
 <picture>
